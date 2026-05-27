@@ -1,0 +1,64 @@
+/* DROPDOWN FIX */
+
+.classynav ul li .dropdown {
+
+    width: 250px;
+    background: #fff;
+    border-radius: 10px;
+    padding: 10px 0;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+
+}
+
+.classynav ul li .dropdown li {
+
+    display: flex;
+    align-items: center;
+
+}
+
+.classynav ul li .dropdown li a {
+
+    width: 100%;
+    height: 55px;
+
+    display: flex;
+    align-items: center;
+
+    padding: 0 25px !important;
+
+    font-size: 17px !important;
+    font-weight: 600 !important;
+
+    color: #111 !important;
+
+    line-height: normal !important;
+
+    transition: 0.3s;
+
+}
+
+.classynav ul li .dropdown li a:hover {
+
+    background: #000;
+    color: #fff !important;
+    padding-left: 30px !important;
+
+}
+.product-img img{
+    width:100%;
+    height:420px;
+    object-fit:cover;
+    border-radius:10px;
+}
+@media(max-width:768px){
+
+    .section-heading h2{
+        font-size:28px;
+    }
+
+    .single-product-wrapper{
+        margin-bottom:30px;
+    }
+
+}
